@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "2b75968b-4d32-48d1-a962-8c7b2efbe0d5",
+      "email": "admin",
+      "password": "$2b$10$7nRhAWZX/ItRnRLLlIy4NevHz9ABO3DYr/qHTL7jA6k0WWJGq8zS6",
+      "name": "超级管理员",
+      "role": "superadmin",
+      "status": 1,
+      "created_at": "2026-05-14T02:04:06.224Z",
+      "updated_at": "2026-05-14T02:04:06.224Z"
+    },
+    {
+      "id": "7aaf84ca-94a2-47cd-97cb-76bf882a0d8e",
+      "email": "youpgc@foxmail.com",
+      "password": "$2b$10$nX7q8K8O.dQoiKSkFM0BOOEbaHn4R11HOH6fLXF44GYwgiwA808NW",
+      "name": "管理员",
+      "role": "admin",
+      "status": 1,
+      "created_at": "2026-05-14T02:04:06.318Z",
+      "updated_at": "2026-05-14T02:04:06.318Z"
+    }
+  ],
+  "posts": [],
+  "messages": [],
+  "visits": [],
+  "logs": []
+}
